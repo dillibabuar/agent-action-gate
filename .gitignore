@@ -1,0 +1,7 @@
+target/
+*.jsonl
+**/*.rs.bk
+.env
+.env.*
+!.env.example
+credentials.toml
